@@ -74,6 +74,49 @@ PY
 
 已在本机（Linux，Python 3.13）跑通：输出 `scoring matrix OK` 与 `ledger OK (0 rows)`（台账当前无判定行）。CI 另有 structure 一步，见 `.github/workflows/ci.yml`。
 
+## Scouting · 技术尽调产线
+
+> 给现有科技找方向、找缺点——一条可复用的立项前尽调流水线。表体由 `scouting/gen_index.py` 从 `scouting/registry.yaml` 生成，禁止手改；改条目必须改 `registry.yaml` 后重跑脚本。
+
+### 入口
+
+| 文件 | 说明 |
+|---|---|
+| [方法论](scouting/METHOD.md) | 证据分级 E0–E4、主张-证据矩阵、缺口分类 G1–G4、路线判断 R1–R4、三门评审门、S1–S6 流水线 |
+| [立项书模板](scouting/TEMPLATE.md) | 九节单页模板 |
+| [项目登记](scouting/registry.yaml) | 机器可读登记（编号 / 技术 / 领域 / 状态 / 证据 / 路线 / 缺口 / 报告链接） |
+| [生成脚本](scouting/gen_index.py) | 从 `registry.yaml` 生成下表；`python3 scouting/gen_index.py README.md` 注入 |
+| 立项书目录 | `scouting/cases/` |
+
+### 立项清单
+
+<!-- scout-index-begin -->
+> 版本：`0.1` · 最后生成：2026-12-16 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+
+| 编号 | 立项 | 领域 | 状态 | 证据 | 路线 | 缺口 |
+|---|---|---|---|---|---|---|
+| 00 | [00 · HopTo / Hop-1 洞穴测绘功能](cases/00-HopTo-Hop1.md) | 跳跃机器人 · 地下测绘 | DRAFT | E1 | R2 | G4 |
+| 01 | [01 · 系留式洞穴测绘跳跃机器人](cases/01-Tethered-Cave-Hopper.md) | 跳跃机器人 · 地下探测 | DRAFT | E2 | R3 | G2 |
+| 02 | [02 · OFDR 光纤形状传感](cases/02-OFDR-Shape-Sensing.md) | 光纤传感 · 形状重建 | DRAFT | E2 | R2 | G4 |
+| 03 | [03 · 2D 激光三维累积与地下 SLAM](cases/03-2D-LiDAR-Underground-SLAM.md) | 激光雷达 · SLAM · 地下 | DRAFT | E2 | R2 | G2 |
+| 04 | [04 · 3DGS / NeRF 地下重建产品化](cases/04-3DGS-NeRF-Underground.md) | 神经重建 · 地下测绘 | DRAFT | E2 | R2 | G2 |
+| 05 | [05 · 微小型激光雷达与深度相机供应链](cases/05-Mini-LiDAR-SupplyChain.md) | 传感器 · 供应链 | DRAFT | E1 | R4 | G3 |
+| 06 | [06 · 洞穴通信中继与系留供电](cases/06-Cave-Comms-TetheredPower.md) | 通信 · 供电 · 地下 | DRAFT | E2 | R3 | G2 |
+| 07 | [07 · 跳跃机器人动力学与减振](cases/07-Hopping-Dynamics-Damping.md) | 动力学 · 机器人控制 | DRAFT | E2 | R1 | G4 |
+<!-- scout-index-end -->
+
+### 复现
+
+```bash
+# 重新生成 README 里的索引表
+python3 scouting/gen_index.py README.md
+
+# 仅打印到 stdout（便于 CI 自检）
+python3 scouting/gen_index.py
+```
+
+---
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |

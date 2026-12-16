@@ -1,0 +1,127 @@
+# Scouting 项目登记
+# 本文件由脚本生成或手工维护均可；表体不手改时请先跑 registry 生成器
+# 更新日期：2026-12-16
+
+version: "0.1"
+updated: "2026-12-16"
+
+projects:
+  - id: 00
+    slug: hopto-hop1
+    name: "HopTo / Hop-1 洞穴测绘功能"
+    domain: "跳跃机器人 · 地下测绘"
+    status: "DRAFT"
+    evidence_level: "E1"
+    route: "R2"
+    gap_type: "G4"
+    report: "cases/00-HopTo-Hop1.md"
+    sources:
+      - "https://www.hopto.tech/"
+      - "Hopcopter Science Robotics 2024 (DOI: 10.1126/scirobotics.adxXXXX)"
+      - "本地仓库中未找到 HopTo_Hop-1_测绘功能研究报告"
+    notes: "Hop-1 为 HopTo 待发布型号（IROS 2026 计划），测绘功能仅为公开主张，无 E2 支撑"
+
+  - id: 01
+    slug: tethered-cave-hopper
+    name: "系留式洞穴测绘跳跃机器人"
+    domain: "跳跃机器人 · 地下探测"
+    status: "DRAFT"
+    evidence_level: "E2"
+    route: "R3"
+    gap_type: "G2"
+    report: "cases/01-Tethered-Cave-Hopper.md"
+    sources:
+      - "NASA JPL Axel rover / Spelunker Cavehopper concept (NTRS 20160010091)"
+      - "OLYMPUS hopping leg robot (arXiv:2310.14876)"
+      - "Hopcopter Science Robotics 2024"
+    notes: "系留供电+跳跃构型的地下组合方案未见独立工作，G2 集成缺口"
+
+  - id: 02
+    slug: ofdr-shape-sensing
+    name: "OFDR 光纤形状传感"
+    domain: "光纤传感 · 形状重建"
+    status: "DRAFT"
+    evidence_level: "E2"
+    route: "R2"
+    gap_type: "G4"
+    report: "cases/02-OFDR-Shape-Sensing.md"
+    sources:
+      - "Liu et al. Laser & Photonics Reviews 2025 (3D-Shape Sensing via Monte Carlo)"
+      - "Transceryn / Li et al. twist-compensated OFDR shape sensing"
+      - "SZU OFDR shape sensor in multicore fiber"
+    notes: "OFDR 形状传感在软机器人/医疗有 E2 支撑，地下场景 G4 验证缺口"
+
+  - id: 03
+    slug: lidar-underground-slam
+    name: "2D 激光三维累积与地下 SLAM"
+    domain: "激光雷达 · SLAM · 地下"
+    status: "DRAFT"
+    evidence_level: "E2"
+    route: "R2"
+    gap_type: "G2"
+    report: "cases/03-2D-LiDAR-Underground-SLAM.md"
+    sources:
+      - "Eq-LIO-AGICP (BGRIMM / 等变滤波器矿山 SLAM)"
+      - "LG-SLAM: LiDAR Graph-SLAM (IEEE 2024, underground mines)"
+      - "Swarm-SLAM multi-robot underground (arXiv:2507.21553)"
+    notes: "2D 激光累积 + 3D 重建的地下组合未见开源基准，G2 集成缺口"
+
+  - id: 04
+    slug: gs-nerf-underground
+    name: "3DGS / NeRF 地下重建产品化"
+    domain: "神经重建 · 地下测绘"
+    status: "DRAFT"
+    evidence_level: "E2"
+    route: "R2"
+    gap_type: "G2"
+    report: "cases/04-3DGS-NeRF-Underground.md"
+    sources:
+      - "LiDAR-Anchored 3DGS for Underground (MDPI Remote Sensing 2025)"
+      - "CM-PanoGS 煤矿巷道全景-3DGS (zgmt.com.cn)"
+      - "Sterkfontein Caves Dataset (Brown U, 2024)"
+    notes: "算法有 E2 支撑，缺乏 Cave-in-a-Box 完整产品，G2 集成缺口"
+
+  - id: 05
+    slug: mini-lidar-supply
+    name: "微小型激光雷达与深度相机供应链"
+    domain: "传感器 · 供应链"
+    status: "DRAFT"
+    evidence_level: "E1"
+    route: "R4"
+    gap_type: "G3"
+    report: "cases/05-Mini-LiDAR-SupplyChain.md"
+    sources:
+      - "Hesai JT Series mini 3D LiDAR (CES 2025)"
+      - "奥比中光 Gemini 345Lg 户外双目深度相机"
+      - "览沃 / 因泰立 / 万集 国产 LiDAR 供应链"
+    notes: "供应链数据多为 E1 规格，缺乏小批量 cave-robot 场景验证，G3 供应链缺口"
+
+  - id: 06
+    slug: cave-comms-tethered
+    name: "洞穴通信中继与系留供电"
+    domain: "通信 · 供电 · 地下"
+    status: "DRAFT"
+    evidence_level: "E2"
+    route: "R3"
+    gap_type: "G2"
+    report: "cases/06-Cave-Comms-TetheredPower.md"
+    sources:
+      - "月球熔岩管探测与开发方案设计 (深空探测学报 2024)"
+      - "SpeleoMesh UHF cave comms trial (Tuglow 2025)"
+      - "MST Global underground AXON Power"
+    notes: "通信/供电分别有 E2，一体化 cave robot 组合未见，G2 集成缺口"
+
+  - id: 07
+    slug: hopping-dynamics-damping
+    name: "跳跃机器人动力学与减振"
+    domain: "动力学 · 机器人控制"
+    status: "DRAFT"
+    evidence_level: "E2"
+    route: "R1"
+    gap_type: "G4"
+    report: "cases/07-Hopping-Dynamics-Damping.md"
+    sources:
+      - "SLIP model bipedal robot sequential jumping (Frontiers Robotics 2024)"
+      - "Tunable damping robustness/efficiency trade-off (Sci Rep 2023)"
+      - "Hopcopter reaction-force attitude estimation (Sci Robotics 2024)"
+    notes: "SLIP/减振有 E2 理论，Hopcopter 反力估计有 E2 工程，但地下跳跃场景 G4"
