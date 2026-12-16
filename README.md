@@ -84,26 +84,70 @@ PY
 |---|---|
 | [方法论](scouting/METHOD.md) | 证据分级 E0–E4、主张-证据矩阵、缺口分类 G1–G4、路线判断 R1–R4、三门评审门、S1–S6 流水线 |
 | [立项书模板](scouting/TEMPLATE.md) | 九节单页模板 |
-| [项目登记](scouting/registry.yaml) | 机器可读登记（编号 / 技术 / 领域 / 状态 / 证据 / 路线 / 缺口 / 报告链接） |
-| [生成脚本](scouting/gen_index.py) | 从 `registry.yaml` 生成下表；`python3 scouting/gen_index.py README.md` 注入 |
-| 立项书目录 | `scouting/cases/` |
+| [项目登记](scouting/registry.yaml) | 机器可读登记（编号 / 技术 / 领域 / 状态 / 证据 / 路线 / 缺口 / 报告链接 / 优先级矩阵 / 垂直簇分组） |
+| [生成脚本](scouting/gen_index.py) | 从 `registry.yaml` 生成 README 索引表 + portfolio 优先级表；`python3 scouting/gen_index.py README.md` 注入 |
+| [优先级矩阵](scouting/priority-matrix.md) | 影响 × 可行性 × 证据空白 的 10 赛道排序 + 执行建议 |
+| 地下机器人立项书 | `scouting/cases/`（00–07） |
+| portfolio 十赛道 brief | `scouting/portfolio/`（08–17） |
 
 ### 立项清单
 
 <!-- scout-index-begin -->
-> 版本：`0.1` · 最后生成：2026-12-16 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.2` · 最后生成：2026-12-16 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+
+### 地下机器人 · 8 条
+
+> 洞穴跳跃机器人、地下测绘、地下通信等。00–07 为该簇的 8 份立项书。
 
 | 编号 | 立项 | 领域 | 状态 | 证据 | 路线 | 缺口 |
 |---|---|---|---|---|---|---|
-| 00 | [00 · HopTo / Hop-1 洞穴测绘功能](cases/00-HopTo-Hop1.md) | 跳跃机器人 · 地下测绘 | DRAFT | E1 | R2 | G4 |
-| 01 | [01 · 系留式洞穴测绘跳跃机器人](cases/01-Tethered-Cave-Hopper.md) | 跳跃机器人 · 地下探测 | DRAFT | E2 | R3 | G2 |
-| 02 | [02 · OFDR 光纤形状传感](cases/02-OFDR-Shape-Sensing.md) | 光纤传感 · 形状重建 | DRAFT | E2 | R2 | G4 |
-| 03 | [03 · 2D 激光三维累积与地下 SLAM](cases/03-2D-LiDAR-Underground-SLAM.md) | 激光雷达 · SLAM · 地下 | DRAFT | E2 | R2 | G2 |
-| 04 | [04 · 3DGS / NeRF 地下重建产品化](cases/04-3DGS-NeRF-Underground.md) | 神经重建 · 地下测绘 | DRAFT | E2 | R2 | G2 |
-| 05 | [05 · 微小型激光雷达与深度相机供应链](cases/05-Mini-LiDAR-SupplyChain.md) | 传感器 · 供应链 | DRAFT | E1 | R4 | G3 |
-| 06 | [06 · 洞穴通信中继与系留供电](cases/06-Cave-Comms-TetheredPower.md) | 通信 · 供电 · 地下 | DRAFT | E2 | R3 | G2 |
-| 07 | [07 · 跳跃机器人动力学与减振](cases/07-Hopping-Dynamics-Damping.md) | 动力学 · 机器人控制 | DRAFT | E2 | R1 | G4 |
+| 00 | [00 · HopTo / Hop-1 洞穴测绘功能](scouting/cases/00-HopTo-Hop1.md) | 跳跃机器人 · 地下测绘 | DRAFT | E1 | R2 | G4 |
+| 01 | [01 · 系留式洞穴测绘跳跃机器人](scouting/cases/01-Tethered-Cave-Hopper.md) | 跳跃机器人 · 地下探测 | DRAFT | E2 | R3 | G2 |
+| 02 | [02 · OFDR 光纤形状传感](scouting/cases/02-OFDR-Shape-Sensing.md) | 光纤传感 · 形状重建 | DRAFT | E2 | R2 | G4 |
+| 03 | [03 · 2D 激光三维累积与地下 SLAM](scouting/cases/03-2D-LiDAR-Underground-SLAM.md) | 激光雷达 · SLAM · 地下 | DRAFT | E2 | R2 | G2 |
+| 04 | [04 · 3DGS / NeRF 地下重建产品化](scouting/cases/04-3DGS-NeRF-Underground.md) | 神经重建 · 地下测绘 | DRAFT | E2 | R2 | G2 |
+| 05 | [05 · 微小型激光雷达与深度相机供应链](scouting/cases/05-Mini-LiDAR-SupplyChain.md) | 传感器 · 供应链 | DRAFT | E1 | R4 | G3 |
+| 06 | [06 · 洞穴通信中继与系留供电](scouting/cases/06-Cave-Comms-TetheredPower.md) | 通信 · 供电 · 地下 | DRAFT | E2 | R3 | G2 |
+| 07 | [07 · 跳跃机器人动力学与减振](scouting/cases/07-Hopping-Dynamics-Damping.md) | 动力学 · 机器人控制 | DRAFT | E2 | R1 | G4 |
+
+### 跨行业前沿技术赛道 · 10 条
+
+> 十个非地下场景的高科技赛道 brief，每条一页，覆盖半导体、人形、固态电池、绿氢、手术机器人、医学影像、eVTOL、低轨卫星、AI 芯片散热、工业软件。
+
+| 编号 | 立项 | 领域 | 状态 | 证据 | 路线 | 缺口 |
+|---|---|---|---|---|---|---|
+| 08 | [08 · 半导体设备与先进封装](scouting/portfolio/08-Semiconductor-Advanced-Packaging.md) | 半导体 · 设备 · 先进封装 | DRAFT | E1 | R4 | G3 |
+| 09 | [09 · 人形机器人关节与灵巧手](scouting/portfolio/09-Humanoid-Joints-Hands.md) | 人形机器人 · 核心部件 | DRAFT | E1 | R2 | G2 |
+| 10 | [10 · 固态电池](scouting/portfolio/10-Solid-State-Battery.md) | 电池 · 储能 | DRAFT | E1 | R3 | G1 |
+| 11 | [11 · 绿氢电解槽](scouting/portfolio/11-Green-Hydrogen-Electrolyzer.md) | 氢能 · 电解 | DRAFT | E1 | R4 | G2 |
+| 12 | [12 · 手术机器人](scouting/portfolio/12-Surgical-Robot.md) | 医疗器械 · 机器人 | DRAFT | E2 | R4 | G1 |
+| 13 | [13 · 医学影像设备](scouting/portfolio/13-Medical-Imaging.md) | 医疗器械 · 影像 | DRAFT | E2 | R2 | G1 |
+| 14 | [14 · eVTOL](scouting/portfolio/14-eVTOL.md) | 低空经济 · 飞行器 | DRAFT | E1 | R4 | G2 |
+| 15 | [15 · 低轨卫星](scouting/portfolio/15-LEO-Satellite.md) | 航天 · 通信 | DRAFT | E1 | R4 | G3 |
+| 16 | [16 · AI 芯片与先进散热](scouting/portfolio/16-AI-Chip-Thermal.md) | 算力 · 芯片 · 散热 | DRAFT | E1 | R2 | G2 |
+| 17 | [17 · 工业软件 CAE / EDA](scouting/portfolio/17-Industrial-CAE-EDA.md) | 工业软件 · 仿真 · 设计自动化 | DRAFT | E1 | R4 | G3 |
 <!-- scout-index-end -->
+
+### Portfolio 优先级矩阵
+
+<!-- scout-priority-begin -->
+> 版本：`0.2` · 最后生成：2026-12-16 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+
+| Rank | 编号 | 赛道 | 影响 | 可行 | 空白 | Score |
+|---|---|---|---|---|---|---|
+| 1 | [10 · 固态电池](portfolio/10-Solid-State-Battery.md) | 5 | 3 | 4 | 4 |
+| 2 | [16 · AI 芯片与先进散热](portfolio/16-AI-Chip-Thermal.md) | 5 | 3 | 3 | 4 |
+| 3 | [13 · 医学影像设备](portfolio/13-Medical-Imaging.md) | 4 | 3 | 2 | 3 |
+| 4 | [09 · 人形机器人关节与灵巧手](portfolio/09-Humanoid-Joints-Hands.md) | 4 | 4 | 2 | 3 |
+| 5 | [08 · 半导体设备与先进封装](portfolio/08-Semiconductor-Advanced-Packaging.md) | 5 | 2 | 3 | 3 |
+| 6 | [11 · 绿氢电解槽](portfolio/11-Green-Hydrogen-Electrolyzer.md) | 4 | 3 | 2 | 3 |
+| 7 | [12 · 手术机器人](portfolio/12-Surgical-Robot.md) | 4 | 2 | 2 | 3 |
+| 8 | [14 · eVTOL](portfolio/14-eVTOL.md) | 4 | 2 | 3 | 3 |
+| 9 | [15 · 低轨卫星](portfolio/15-LEO-Satellite.md) | 5 | 1 | 2 | 3 |
+| 10 | [17 · 工业软件 CAE / EDA](portfolio/17-Industrial-CAE-EDA.md) | 4 | 3 | 2 | 3 |
+
+> 优先级矩阵由 `scouting/priority-matrix.md` 提供详细说明与执行建议；本表仅展示排序。
+<!-- scout-priority-end -->
 
 ### 复现
 
