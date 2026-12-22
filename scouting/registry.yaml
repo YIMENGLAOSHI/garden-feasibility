@@ -44,7 +44,7 @@ projects:
     route: "R3"
     gap_type: "G2"
     report: "cases/01-Tethered-Cave-Hopper.md"
-    execution: "2026-12-22 文档修正完成（差异点收窄为跳跃-系留耦合，N-01-09/11/13）；硬件验证排队第三批"
+    execution: "2026-12-22 执行仓 hoptether 启动：C-T1 摆振仿真 360 格点（垂直±2° 89% 过、横跳 0% 过）+ 外协五件套 + N-01-09 对照设计；沙箱等机时"
 
   - id: 02
     cluster: underground_robot
