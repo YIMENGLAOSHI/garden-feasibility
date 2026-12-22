@@ -1,10 +1,11 @@
 # Scouting 项目登记
 # 表体由 scouting/gen_index.py 生成；改条目必须改本文件后重跑脚本
 # 更新日期：2026-12-22
-# 版本：0.8 — 00/02/05/07/14 进入执行线（收线批，执行仓 hopto-audit / caveofdr-sim / minilidar-supply-audit / hop-damping-sweep / evtol-cost-audit）——全 portfolio + 地下簇 19 项全部进入执行线
+# 版本：0.9 — 19/20/21（S9 涌现：公理债务仪表盘 / 主张-证明图谱 / 简并相变）进入执行线；方法簇 18–21
+# 更新日期：2026-12-23
 
-version: "0.8"
-updated: "2026-12-22"
+version: "0.9"
+updated: "2026-12-23"
 
 # 垂直簇分组
 clusters:
@@ -19,7 +20,7 @@ clusters:
   method:
     name: "方法与流程线"
     description: "research-os 流水线孵化的方法层项目；编号 18 起。首个项目为流动拓扑存储，聚焦全局拓扑不变量编码与抗抽取验证。"
-    ids: [18]
+    ids: [18, 19, 20, 21]
 
 # 00–07：地下机器人簇立项书
 projects:
@@ -251,6 +252,44 @@ projects:
     route: "R3"
     gap_type: "G2"
     report: "cases/18-Flow-Topological-Storage.md"
+    execution: "2026-12-23 G1/G2 冻结（FTS-PROTO-0.3）+ C-10 稀疏几何 EXTENDED + 询价函备妥未发；判定仍 HOLD"
+
+  # 19–21：S9 涌现三仓（2026-12-23）
+  - id: 19
+    cluster: method
+    slug: axiom-debt-dashboard
+    name: "公理债务仪表盘"
+    domain: "形式化审计 · 公理债务"
+    status: "RUNNING"
+    evidence_level: "E4"
+    route: "R4"
+    gap_type: "G1"
+    report: "cases/18-Flow-Topological-Storage.md"
+    execution: "2026-12-23 S9 涌现建仓 axiom-debt-dashboard：C-002 样本级 SUPPORTED（15/30 可清偿）；全库 478 检验 OPEN"
+
+  - id: 20
+    cluster: method
+    slug: claim-proof-graph
+    name: "主张—证明双向可追图谱"
+    domain: "理论审计 · 血缘图谱"
+    status: "RUNNING"
+    evidence_level: "E4"
+    route: "R4"
+    gap_type: "G1"
+    report: "cases/18-Flow-Topological-Storage.md"
+    execution: "2026-12-23 S9 涌现建仓 claim-proof-graph：C-003 样本级 SUPPORTED（覆盖率 0.8667）；全库解析 OPEN"
+
+  - id: 21
+    cluster: method
+    slug: degeneracy-phase-study
+    name: "简并相变普适性研究"
+    domain: "图编码 · 相图普适性"
+    status: "RUNNING"
+    evidence_level: "E4"
+    route: "R3"
+    gap_type: "G2"
+    report: "cases/18-Flow-Topological-Storage.md"
+    execution: "2026-12-23 S9 涌现建仓 degeneracy-phase-study：H-U1/U3 SUPPORTED、H-U2 REFUTED（C-011 涌现）"
 
 # 优先级矩阵（impact × feasibility × evidence gap，每项 1–5）
 # impact     战略重要性 / 政策驱动 / 市场规模
