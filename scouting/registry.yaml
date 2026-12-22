@@ -1,9 +1,9 @@
 # Scouting 项目登记
 # 表体由 scouting/gen_index.py 生成；改条目必须改本文件后重跑脚本
 # 更新日期：2026-12-22
-# 版本：0.4 — 10/16 进入执行线（第一批 S4，执行仓 solid-state-audit / ai-compute-audit）；01 文档修正
+# 版本：0.5 — 03/04/06 进入执行线（地下簇，执行仓 cave-slam-bench / cavegs-audit / cavewire）
 
-version: "0.4"
+version: "0.5"
 updated: "2026-12-22"
 
 # 垂直簇分组
@@ -62,22 +62,24 @@ projects:
     slug: lidar-underground-slam
     name: "2D 激光三维累积与地下 SLAM"
     domain: "激光雷达 · SLAM · 地下"
-    status: "DRAFT"
-    evidence_level: "E2"
+    status: "RUNNING"
+    evidence_level: "E4"
     route: "R2"
     gap_type: "G2"
     report: "cases/03-2D-LiDAR-Underground-SLAM.md"
+    execution: "2026-12-22 进入执行线：执行仓 cave-slam-bench（C1 12×/C2 成立，J1 否定 3.98>0.5，外协五件套就绪）"
 
   - id: 04
     cluster: underground_robot
     slug: gs-nerf-underground
     name: "3DGS / NeRF 地下重建产品化"
     domain: "神经重建 · 地下测绘"
-    status: "DRAFT"
-    evidence_level: "E2"
+    status: "RUNNING"
+    evidence_level: "E4"
     route: "R2"
     gap_type: "G2"
     report: "cases/04-3DGS-NeRF-Underground.md"
+    execution: "2026-12-22 进入执行线：执行仓 cavegs-audit（三判据审计器+负对照四项正确+Cave-in-a-Box 协议）"
 
   - id: 05
     cluster: underground_robot
@@ -95,11 +97,12 @@ projects:
     slug: cave-comms-tethered
     name: "洞穴通信中继与系留供电"
     domain: "通信 · 供电 · 地下"
-    status: "DRAFT"
-    evidence_level: "E2"
+    status: "RUNNING"
+    evidence_level: "E4"
     route: "R3"
     gap_type: "G2"
     report: "cases/06-Cave-Comms-TetheredPower.md"
+    execution: "2026-12-22 进入执行线：执行仓 cavewire（50m 可行、200m 全灭；同轴馈电/纯铜承力 REFUTED）"
 
   - id: 07
     cluster: underground_robot

@@ -95,7 +95,7 @@ PY
 ### 立项清单
 
 <!-- scout-index-begin -->
-> 版本：`0.4` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.5` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
 
 ### 地下机器人 · 8 条
 
@@ -106,10 +106,10 @@ PY
 | 00 | [00 · HopTo / Hop-1 洞穴测绘功能](scouting/cases/00-HopTo-Hop1.md) | 跳跃机器人 · 地下测绘 | DRAFT | E1 | R2 | G4 |
 | 01 | [01 · 系留式洞穴测绘跳跃机器人](scouting/cases/01-Tethered-Cave-Hopper.md) | 跳跃机器人 · 地下探测 | RUNNING | E2 | R3 | G2 |
 | 02 | [02 · OFDR 光纤形状传感](scouting/cases/02-OFDR-Shape-Sensing.md) | 光纤传感 · 形状重建 | DRAFT | E2 | R2 | G4 |
-| 03 | [03 · 2D 激光三维累积与地下 SLAM](scouting/cases/03-2D-LiDAR-Underground-SLAM.md) | 激光雷达 · SLAM · 地下 | DRAFT | E2 | R2 | G2 |
-| 04 | [04 · 3DGS / NeRF 地下重建产品化](scouting/cases/04-3DGS-NeRF-Underground.md) | 神经重建 · 地下测绘 | DRAFT | E2 | R2 | G2 |
+| 03 | [03 · 2D 激光三维累积与地下 SLAM](scouting/cases/03-2D-LiDAR-Underground-SLAM.md) | 激光雷达 · SLAM · 地下 | RUNNING | E4 | R2 | G2 |
+| 04 | [04 · 3DGS / NeRF 地下重建产品化](scouting/cases/04-3DGS-NeRF-Underground.md) | 神经重建 · 地下测绘 | RUNNING | E4 | R2 | G2 |
 | 05 | [05 · 微小型激光雷达与深度相机供应链](scouting/cases/05-Mini-LiDAR-SupplyChain.md) | 传感器 · 供应链 | DRAFT | E1 | R4 | G3 |
-| 06 | [06 · 洞穴通信中继与系留供电](scouting/cases/06-Cave-Comms-TetheredPower.md) | 通信 · 供电 · 地下 | DRAFT | E2 | R3 | G2 |
+| 06 | [06 · 洞穴通信中继与系留供电](scouting/cases/06-Cave-Comms-TetheredPower.md) | 通信 · 供电 · 地下 | RUNNING | E4 | R3 | G2 |
 | 07 | [07 · 跳跃机器人动力学与减振](scouting/cases/07-Hopping-Dynamics-Damping.md) | 动力学 · 机器人控制 | DRAFT | E2 | R1 | G4 |
 
 ### 跨行业前沿技术赛道 · 10 条
@@ -141,7 +141,7 @@ PY
 ### Portfolio 优先级矩阵
 
 <!-- scout-priority-begin -->
-> 版本：`0.4` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.5` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
 
 | Rank | 编号 | 赛道 | 影响 | 可行 | 空白 | Score |
 |---|---|---|---|---|---|---|

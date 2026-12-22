@@ -51,4 +51,4 @@
    与 [`ai-compute-audit`](https://github.com/YIMENGLAOSHI/ai-compute-audit) 已建立并启动；
 2. **Score = 3 且 G2 集成缺口 ≥ 可行性 4** 的四条（人形 09 / 半导体 08 / 绿氢 11 / 工业软件 17）建议做 R4 审计 + R2 小部件；
 3. **Score = 3 但 G3 供应链缺口高** 的两条（低轨 15 / 医疗 12）建议只做审计，不做开发；
-4. 地下机器人 01/03/04/06 建议 **单独排在 portfolio 之前**，因为它们的 G2 集成缺口完全在团队现有能力覆盖内（Crazyflie + LiDAR + 3DGS + 系留绳）。
+4. 地下机器人 01/03/04/06 建议 **单独排在 portfolio 之前**，因为它们的 G2 集成缺口完全在团队现有能力覆盖内（Crazyflie + LiDAR + 3DGS + 系留绳）。**2026-12-22 更新：03/04/06 已进入执行线**（执行仓 cave-slam-bench / cavegs-audit / cavewire，零硬件阶段完成，等真机机时/点云/样绳）。
