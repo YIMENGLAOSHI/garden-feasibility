@@ -1,9 +1,9 @@
 # Scouting 项目登记
 # 表体由 scouting/gen_index.py 生成；改条目必须改本文件后重跑脚本
 # 更新日期：2026-12-22
-# 版本：0.5 — 03/04/06 进入执行线（地下簇，执行仓 cave-slam-bench / cavegs-audit / cavewire）
+# 版本：0.6 — 08/09/13 进入执行线（第二批，执行仓 semi-equip-audit / humanoid-joint-bench / medimaging-audit）
 
-version: "0.5"
+version: "0.6"
 updated: "2026-12-22"
 
 # 垂直簇分组
@@ -121,22 +121,24 @@ projects:
     slug: semiconductor-advanced-packaging
     name: "半导体设备与先进封装"
     domain: "半导体 · 设备 · 先进封装"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R4"
     gap_type: "G3"
     report: "portfolio/08-Semiconductor-Advanced-Packaging.md"
+    execution: "2026-12-22 进入执行线（第二批）：执行仓 semi-equip-audit（R0-R4 可复现性阶梯 + 负对照 PASS + AI/CoWoS 主张 limitation；C-S2 外协等机时）"
 
   - id: 09
     cluster: portfolio
     slug: humanoid-joints-hands
     name: "人形机器人关节与灵巧手"
     domain: "人形机器人 · 核心部件"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R2"
     gap_type: "G2"
     report: "portfolio/09-Humanoid-Joints-Hands.md"
+    execution: "2026-12-22 进入执行线（第二批）：执行仓 humanoid-joint-bench（力矩密度口径审计 J3 排名翻转 + 五指标评分链 J5 区分度；>100Nm/kg 判 E0；C-H3 外协等样品）"
 
   - id: 10
     cluster: portfolio
@@ -177,11 +179,12 @@ projects:
     slug: medical-imaging
     name: "医学影像设备"
     domain: "医疗器械 · 影像"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E2"
     route: "R2"
     gap_type: "G1"
     report: "portfolio/13-Medical-Imaging.md"
+    execution: "2026-12-22 进入执行线（第二批，rank 3）：执行仓 medimaging-audit（C-M1 测量链四判据全过 + 剂量口径违规 2 条 + C-M2 外协等三家设备数据）"
 
   - id: 14
     cluster: portfolio
