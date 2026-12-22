@@ -1,9 +1,9 @@
 # Scouting 项目登记
 # 表体由 scouting/gen_index.py 生成；改条目必须改本文件后重跑脚本
 # 更新日期：2026-12-22
-# 版本：0.7 — 11/12/15/17 进入执行线（第四批，执行仓 hydrogen-lcoh / surgical-robot-audit / leo-constellation-audit / eda-coverage-audit）
+# 版本：0.8 — 00/02/05/07/14 进入执行线（收线批，执行仓 hopto-audit / caveofdr-sim / minilidar-supply-audit / hop-damping-sweep / evtol-cost-audit）——全 portfolio + 地下簇 19 项全部进入执行线
 
-version: "0.7"
+version: "0.8"
 updated: "2026-12-22"
 
 # 垂直簇分组
@@ -28,11 +28,12 @@ projects:
     slug: hopto-hop1
     name: "HopTo / Hop-1 洞穴测绘功能"
     domain: "跳跃机器人 · 地下测绘"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R2"
     gap_type: "G4"
     report: "cases/00-HopTo-Hop1.md"
+    execution: "2026-12-22 进入执行线（收线批）：执行仓 hopto-audit（场景外推审计：「可用于洞穴测绘」SCENE_EXTRAPOLATION；挂载预算 250g@20g=49.1N UNVERIFIED；C-HO2 外协）"
 
   - id: 01
     cluster: underground_robot
@@ -51,11 +52,12 @@ projects:
     slug: ofdr-shape-sensing
     name: "OFDR 光纤形状传感"
     domain: "光纤传感 · 形状重建"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E2"
     route: "R2"
     gap_type: "G4"
     report: "cases/02-OFDR-Shape-Sensing.md"
+    execution: "2026-12-22 进入执行线（收线批）：执行仓 caveofdr-sim（全链仿真机器精度 2e-15m；0.63% 主张不被离散化反证；扭转补偿方向性 9.6e5x；C-OF2 外协）"
 
   - id: 03
     cluster: underground_robot
@@ -86,11 +88,12 @@ projects:
     slug: mini-lidar-supply
     name: "微小型激光雷达与深度相机供应链"
     domain: "传感器 · 供应链"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R4"
     gap_type: "G3"
     report: "cases/05-Mini-LiDAR-SupplyChain.md"
+    execution: "2026-12-22 进入执行线（收线批）：执行仓 minilidar-supply-audit（三硬约束零合格：最轻 95g 超限 90%；lead time 全线 UNVERIFIED；C-SC2 外协）"
 
   - id: 06
     cluster: underground_robot
@@ -109,11 +112,12 @@ projects:
     slug: hopping-dynamics-damping
     name: "跳跃机器人动力学与减振"
     domain: "动力学 · 机器人控制"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E2"
     route: "R1"
     gap_type: "G4"
     report: "cases/07-Hopping-Dynamics-Damping.md"
+    execution: "2026-12-22 进入执行线（收线批）：执行仓 hop-damping-sweep（slack trade-off 首次量化：15mm 零代价换 12-16% 鲁棒；20g 冲击谱；NO_TAKEOFF 物理边界；C-HD2 外协）"
 
   # 08–17：portfolio 十赛道 brief
   - id: 08
@@ -193,11 +197,12 @@ projects:
     slug: evtol
     name: "eVTOL"
     domain: "低空经济 · 飞行器"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R4"
     gap_type: "G2"
     report: "portfolio/14-eVTOL.md"
+    execution: "2026-12-22 进入执行线（收线批）：执行仓 evtol-cost-audit（J3 证伪：2030 成本<直升机 1/10 -> 0.32；反解瓶颈固定项 $170/h；payload-range 标定 32km；C-EV2 外协）"
 
   - id: 15
     cluster: portfolio

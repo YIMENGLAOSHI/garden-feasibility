@@ -59,3 +59,11 @@
    另 **rank 3 的医学影像 13**（R2 统一基准路线）已于 2026-12-22 进入执行线（执行仓 [`medimaging-audit`](https://github.com/YIMENGLAOSHI/medimaging-audit)，
    C-M1 测量链四判据全过；C-M2 等三家设备数据）；
 4. 地下机器人 01/03/04/06 建议 **单独排在 portfolio 之前**，因为它们的 G2 集成缺口完全在团队现有能力覆盖内（Crazyflie + LiDAR + 3DGS + 系留绳）。**2026-12-22 更新：03/04/06 已进入执行线**（执行仓 cave-slam-bench / cavegs-audit / cavewire，零硬件阶段完成，等真机机时/点云/样绳）。
+5. **2026-12-22 收线批次**：剩余 00/02/05/07 + eVTOL 14 全部进入执行线（执行仓
+   [`hopto-audit`](https://github.com/YIMENGLAOSHI/hopto-audit) /
+   [`caveofdr-sim`](https://github.com/YIMENGLAOSHI/caveofdr-sim) /
+   [`minilidar-supply-audit`](https://github.com/YIMENGLAOSHI/minilidar-supply-audit) /
+   [`hop-damping-sweep`](https://github.com/YIMENGLAOSHI/hop-damping-sweep) /
+   [`evtol-cost-audit`](https://github.com/YIMENGLAOSHI/evtol-cost-audit)）。
+   **至此 19/19 项全部进入执行线**，零硬件证伪阶段全完成；下一步是 19 条外协数据门
+   （C-xx2 系列，全部 EXTERNAL_NOT_RUN 待数据/机时/样品）。
