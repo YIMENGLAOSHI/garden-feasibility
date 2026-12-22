@@ -50,9 +50,12 @@
    ——**已采纳（2026-12-22）**：执行仓 [`solid-state-audit`](https://github.com/YIMENGLAOSHI/solid-state-audit)
    与 [`ai-compute-audit`](https://github.com/YIMENGLAOSHI/ai-compute-audit) 已建立并启动；
 2. **Score = 3 且 G2 集成缺口 ≥ 可行性 4** 的四条（人形 09 / 半导体 08 / 绿氢 11 / 工业软件 17）建议做 R4 审计 + R2 小部件
-   ——**部分采纳（2026-12-22）**：09/08 已进入执行线（执行仓 [`humanoid-joint-bench`](https://github.com/YIMENGLAOSHI/humanoid-joint-bench)、
-   [`semi-equip-audit`](https://github.com/YIMENGLAOSHI/semi-equip-audit)）；11/17 待下一批；
-3. **Score = 3 但 G3 供应链缺口高** 的两条（低轨 15 / 医疗 12）建议只做审计，不做开发；
+   ——**全部采纳（2026-12-22）**：09/08 已进入执行线（执行仓 [`humanoid-joint-bench`](https://github.com/YIMENGLAOSHI/humanoid-joint-bench)、
+   [`semi-equip-audit`](https://github.com/YIMENGLAOSHI/semi-equip-audit)）；11/17 已进入执行线（执行仓 [`hydrogen-lcoh`](https://github.com/YIMENGLAOSHI/hydrogen-lcoh)、
+   [`eda-coverage-audit`](https://github.com/YIMENGLAOSHI/eda-coverage-audit)）；
+3. **Score = 3 但 G3 供应链缺口高** 的两条（低轨 15 / 医疗 12）建议只做审计，不做开发
+   ——**已采纳（2026-12-22）**：执行仓 [`leo-constellation-audit`](https://github.com/YIMENGLAOSHI/leo-constellation-audit)（万星计划对账）、
+   [`surgical-robot-audit`](https://github.com/YIMENGLAOSHI/surgical-robot-audit)（Meta 引擎 + 口径审计）；
    另 **rank 3 的医学影像 13**（R2 统一基准路线）已于 2026-12-22 进入执行线（执行仓 [`medimaging-audit`](https://github.com/YIMENGLAOSHI/medimaging-audit)，
    C-M1 测量链四判据全过；C-M2 等三家设备数据）；
 4. 地下机器人 01/03/04/06 建议 **单独排在 portfolio 之前**，因为它们的 G2 集成缺口完全在团队现有能力覆盖内（Crazyflie + LiDAR + 3DGS + 系留绳）。**2026-12-22 更新：03/04/06 已进入执行线**（执行仓 cave-slam-bench / cavegs-audit / cavewire，零硬件阶段完成，等真机机时/点云/样绳）。

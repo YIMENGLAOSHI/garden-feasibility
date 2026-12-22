@@ -1,9 +1,9 @@
 # Scouting 项目登记
 # 表体由 scouting/gen_index.py 生成；改条目必须改本文件后重跑脚本
 # 更新日期：2026-12-22
-# 版本：0.6 — 08/09/13 进入执行线（第二批，执行仓 semi-equip-audit / humanoid-joint-bench / medimaging-audit）
+# 版本：0.7 — 11/12/15/17 进入执行线（第四批，执行仓 hydrogen-lcoh / surgical-robot-audit / leo-constellation-audit / eda-coverage-audit）
 
-version: "0.6"
+version: "0.7"
 updated: "2026-12-22"
 
 # 垂直簇分组
@@ -157,22 +157,24 @@ projects:
     slug: green-hydrogen-electrolyzer
     name: "绿氢电解槽"
     domain: "氢能 · 电解"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R4"
     gap_type: "G2"
     report: "portfolio/11-Green-Hydrogen-Electrolyzer.md"
+    execution: "2026-12-22 进入执行线（第四批）：执行仓 hydrogen-lcoh（LCOH 统一模型 J1 证伪 PEM 3-4 倍持平主张、反解 CAPEX<=1.2x；电耗 HHV/LHV 口径违规；C-HY2 外协待运维数据）"
 
   - id: 12
     cluster: portfolio
     slug: surgical-robot
     name: "手术机器人"
     domain: "医疗器械 · 机器人"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E2"
     route: "R4"
     gap_type: "G1"
     report: "portfolio/12-Surgical-Robot.md"
+    execution: "2026-12-22 进入执行线（第四批）：执行仓 surgical-robot-audit（DL Meta 引擎手算已知答案过；装机 9024 STALE->12100；P<0.05 缺 n/a 不可复核；C-SR2 PRISMA 外协）"
 
   - id: 13
     cluster: portfolio
@@ -202,11 +204,12 @@ projects:
     slug: leo-satellite
     name: "低轨卫星"
     domain: "航天 · 通信"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R4"
     gap_type: "G3"
     report: "portfolio/15-LEO-Satellite.md"
+    execution: "2026-12-22 进入执行线（第四批，审计价值>开发价值）：执行仓 leo-constellation-audit（万星计划 3.8 万颗对账：4 万口径 RECONCILED / 5.3 万 UNRECONCILED；C-LEO2 Space Track 外协）"
 
   - id: 16
     cluster: portfolio
@@ -225,11 +228,12 @@ projects:
     slug: industrial-simulation
     name: "工业软件 CAE / EDA"
     domain: "工业软件 · 仿真 · 设计自动化"
-    status: "DRAFT"
+    status: "RUNNING"
     evidence_level: "E1"
     route: "R4"
     gap_type: "G3"
     report: "portfolio/17-Industrial-CAE-EDA.md"
+    execution: "2026-12-22 进入执行线（第四批）：执行仓 eda-coverage-audit（13 工具 0-5 覆盖率分级 华大九天 2.91 vs Synopsys 4.75；领先主张缺限定条件不可比；C-E2 逐工具 benchmark 外协）"
 
   # 18：research-os 流水线孵化的第一个方法层项目
   - id: 18

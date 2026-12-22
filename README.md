@@ -95,7 +95,7 @@ PY
 ### 立项清单
 
 <!-- scout-index-begin -->
-> 版本：`0.6` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.7` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
 
 ### 地下机器人 · 8 条
 
@@ -121,13 +121,13 @@ PY
 | 08 | [08 · 半导体设备与先进封装](scouting/portfolio/08-Semiconductor-Advanced-Packaging.md) | 半导体 · 设备 · 先进封装 | RUNNING | E1 | R4 | G3 |
 | 09 | [09 · 人形机器人关节与灵巧手](scouting/portfolio/09-Humanoid-Joints-Hands.md) | 人形机器人 · 核心部件 | RUNNING | E1 | R2 | G2 |
 | 10 | [10 · 固态电池](scouting/portfolio/10-Solid-State-Battery.md) | 电池 · 储能 | RUNNING | E1 | R3 | G1 |
-| 11 | [11 · 绿氢电解槽](scouting/portfolio/11-Green-Hydrogen-Electrolyzer.md) | 氢能 · 电解 | DRAFT | E1 | R4 | G2 |
-| 12 | [12 · 手术机器人](scouting/portfolio/12-Surgical-Robot.md) | 医疗器械 · 机器人 | DRAFT | E2 | R4 | G1 |
+| 11 | [11 · 绿氢电解槽](scouting/portfolio/11-Green-Hydrogen-Electrolyzer.md) | 氢能 · 电解 | RUNNING | E1 | R4 | G2 |
+| 12 | [12 · 手术机器人](scouting/portfolio/12-Surgical-Robot.md) | 医疗器械 · 机器人 | RUNNING | E2 | R4 | G1 |
 | 13 | [13 · 医学影像设备](scouting/portfolio/13-Medical-Imaging.md) | 医疗器械 · 影像 | RUNNING | E2 | R2 | G1 |
 | 14 | [14 · eVTOL](scouting/portfolio/14-eVTOL.md) | 低空经济 · 飞行器 | DRAFT | E1 | R4 | G2 |
-| 15 | [15 · 低轨卫星](scouting/portfolio/15-LEO-Satellite.md) | 航天 · 通信 | DRAFT | E1 | R4 | G3 |
+| 15 | [15 · 低轨卫星](scouting/portfolio/15-LEO-Satellite.md) | 航天 · 通信 | RUNNING | E1 | R4 | G3 |
 | 16 | [16 · AI 芯片与先进散热](scouting/portfolio/16-AI-Chip-Thermal.md) | 算力 · 芯片 · 散热 | RUNNING | E1 | R2 | G2 |
-| 17 | [17 · 工业软件 CAE / EDA](scouting/portfolio/17-Industrial-CAE-EDA.md) | 工业软件 · 仿真 · 设计自动化 | DRAFT | E1 | R4 | G3 |
+| 17 | [17 · 工业软件 CAE / EDA](scouting/portfolio/17-Industrial-CAE-EDA.md) | 工业软件 · 仿真 · 设计自动化 | RUNNING | E1 | R4 | G3 |
 
 ### 方法与流程线 · 1 条
 
@@ -141,7 +141,7 @@ PY
 ### Portfolio 优先级矩阵
 
 <!-- scout-priority-begin -->
-> 版本：`0.6` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.7` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
 
 | Rank | 编号 | 赛道 | 影响 | 可行 | 空白 | Score |
 |---|---|---|---|---|---|---|
