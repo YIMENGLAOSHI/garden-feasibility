@@ -89,11 +89,13 @@ PY
 | [优先级矩阵](scouting/priority-matrix.md) | 影响 × 可行性 × 证据空白 的 10 赛道排序 + 执行建议 |
 | 地下机器人立项书 | `scouting/cases/`（00–07） |
 | portfolio 十赛道 brief | `scouting/portfolio/`（08–17） |
+| 方法与流程线 | `scouting/cases/`（18 起，research-os 流水线孵化） |
+| 新闻佐证 | `scouting/news/`（含 `18-flow-topological-storage.md`） |
 
 ### 立项清单
 
 <!-- scout-index-begin -->
-> 版本：`0.2` · 最后生成：2026-12-16 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.3` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
 
 ### 地下机器人 · 8 条
 
@@ -126,12 +128,20 @@ PY
 | 15 | [15 · 低轨卫星](scouting/portfolio/15-LEO-Satellite.md) | 航天 · 通信 | DRAFT | E1 | R4 | G3 |
 | 16 | [16 · AI 芯片与先进散热](scouting/portfolio/16-AI-Chip-Thermal.md) | 算力 · 芯片 · 散热 | DRAFT | E1 | R2 | G2 |
 | 17 | [17 · 工业软件 CAE / EDA](scouting/portfolio/17-Industrial-CAE-EDA.md) | 工业软件 · 仿真 · 设计自动化 | DRAFT | E1 | R4 | G3 |
+
+### 方法与流程线 · 1 条
+
+> research-os 流水线孵化的方法层项目；编号 18 起。首个项目为流动拓扑存储，聚焦全局拓扑不变量编码与抗抽取验证。
+
+| 编号 | 立项 | 领域 | 状态 | 证据 | 路线 | 缺口 |
+|---|---|---|---|---|---|---|
+| 18 | [18 · 流动拓扑存储](scouting/cases/18-Flow-Topological-Storage.md) | 拓扑编码 · 物理不可克隆 · 非固态存储 | RUNNING | E4 | R3 | G2 |
 <!-- scout-index-end -->
 
 ### Portfolio 优先级矩阵
 
 <!-- scout-priority-begin -->
-> 版本：`0.2` · 最后生成：2026-12-16 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
+> 版本：`0.3` · 最后生成：2026-12-22 · 表体由 `scouting/gen_index.py` 从 `registry.yaml` 生成，禁止手改
 
 | Rank | 编号 | 赛道 | 影响 | 可行 | 空白 | Score |
 |---|---|---|---|---|---|---|
